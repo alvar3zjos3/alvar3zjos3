@@ -1,13 +1,10 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=header&reversal=true&text=Jose%20Alvarez&fontSize=60&fontColor=FFFFFF&fontAlign=50&fontAlignY=40&desc=Desarrollador%20Junior%20%7C%20Multimedia&descSize=16&descAlign=50&descAlignY=75&theme=cobalt" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&section=header&reversal=true&text=Jose%20Alvarez&fontSize=60&fontColor=FFFFFF&fontAlign=50&fontAlignY=40&theme=cobalt" />
 </div>
 
 <br>
 
 <div align="center">
-  <a href="https://www.linkedin.com/in/alvarezjos3" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
   <a href="https://www.instagram.com/alvarez_jos3/" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
