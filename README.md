@@ -76,94 +76,40 @@
 
 ---
 
-<h3 align="left">📈 GitHub Analytics</h3>
+<h3 align="left">📈 Análisis de GitHub</h3>
 
-<!-- Estadisticas y lenguajes (Tema Blanco) -->
-<a href="https://github.com/alvar3zjos3#gh-light-mode-only">
-  <table cellspacing="0" cellpadding="0">
-    <tr>
-      <td style="border: 0;">
-          <img
-            src="https://dev-readme-stats.vercel.app/api?username=alvar3zjos3&hide=issues&hide_border=true&number_format=long&rank_icon=percentile&show=reviews,prs_merged,prs_merged_percentage&theme=white#gh-light-mode-only"
-            alt="Mi estadisticas"
-            height="370"
-          />
-      </td>
-      <td style="border: 0;">
-          <img
-            src="https://dev-readme-stats.vercel.app/api/top-langs/?username=alvar3zjos3&hide_border=true&theme=white#gh-light-mode-only"
-            alt="Mis lenguajes"
-            width="280"
-          />
-      </td>
-    </tr>
-  </table>
-</a>
-
-<!-- Estadisticas y lenguajes (Tema Negro) -->
-<a href="https://github.com/alvar3zjos3#gh-dark-mode-only">
-  <table cellspacing="0" cellpadding="0">
-    <tr>
-      <td style="border: 0;">
-        <img
-          src="https://dev-readme-stats.vercel.app/api?username=alvar3zjos3&hide=issues&hide_border=true&icon_color=2d77dc&title_color=2d77dc&text_color=ffffff&bg_color=0d1117&number_format=long&rank_icon=percentile&show=reviews,prs_merged,prs_merged_percentage#gh-dark-mode-only"
-          alt="Mi estadisticas"
-          height="370"
-        />
-      </td>
-      <td style="border: 0;">
-        <img
-          src="https://dev-readme-stats.vercel.app/api/top-langs/?username=alvar3zjos3&icon_color=2d77dc&title_color=2d77dc&text_color=ffffff&bg_color=0d1117&hide_border=true#gh-dark-mode-only"
-          alt="Mis lenguajes"
-          width="280"
-        />
-      </td>
-    </tr>
-  </table>
-</a>
-
-<!-- Estadisticas de racha (Tema Blanco) -->
-<div align="center">
-  <a href="https://github.com/alvar3zjos3#gh-light-mode-only">
-    <img
-       src="https://streak-stats.demolab.com?user=alvar3zjos3&locale=es&type=svg&hide_border=true&fire=2d77dc&ring=2d77dc&currStreakLabel=000000"
-       alt="Mi estadisticas de racha"
-     />
+<p align="center">
+  <a href="https://github.com/alvar3zjos3/dev-readme-stats">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://dev-readme-stats.vercel.app/api?username=alvar3zjos3&amp;hide=issues&amp;number_format=long&amp;rank_icon=percentile&amp;show=reviews%2Cprs_merged%2Cprs_merged_percentage&amp;cache_seconds=43200&amp;border_radius=14&amp;theme=github_dark&amp;border_color=30363d">
+      <img src="https://dev-readme-stats.vercel.app/api?username=alvar3zjos3&amp;hide=issues&amp;number_format=long&amp;rank_icon=percentile&amp;show=reviews%2Cprs_merged%2Cprs_merged_percentage&amp;cache_seconds=43200&amp;border_radius=14&amp;theme=white" alt="Estadísticas de GitHub de Jose Alvarez, revisiones y solicitudes de cambio fusionadas" width="430">
+    </picture>
   </a>
-</div>
-
-
-<!-- Estadisticas de racha (Tema negro) -->
-<div align="center">
-  <a href="https://github.com/alvar3zjos3#gh-dark-mode-only">
-    <img
-       src="https://streak-stats.demolab.com?user=alvar3zjos3&background=0d1117&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff&fire=2d77dc&ring=2d77dc&locale=es&type=svg&hide_border=true"
-       alt="Mi estadisticas de racha"
-     />
+  <a href="https://github.com/alvar3zjos3?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://dev-readme-stats.vercel.app/api/top-langs?username=alvar3zjos3&amp;layout=donut&amp;langs_count=6&amp;cache_seconds=172800&amp;border_radius=14&amp;theme=github_dark&amp;border_color=30363d">
+      <img src="https://dev-readme-stats.vercel.app/api/top-langs?username=alvar3zjos3&amp;layout=donut&amp;langs_count=6&amp;cache_seconds=172800&amp;border_radius=14&amp;theme=white" alt="Lenguajes más usados en mis repositorios" width="320">
+    </picture>
   </a>
-</div>
+</p>
 
-<!-- Wakatime (Tema Blanco) -->
-<div align="center">
-  <a href="https://github.com/alvar3zjos3#gh-light-mode-only">
-    <img
-        src="https://dev-readme-stats.vercel.app/api/wakatime?username=alvar3zjos3&layout=compact&hide_border=true&theme=white"
-        alt="Mi estadisticas de Wakatime"
-      />
+<p align="center">
+  <a href="https://dev-readme-contributions.vercel.app/generador?user=alvar3zjos3&amp;layout=relieve&amp;theme=stats-github-dark&amp;stroke=30363d&amp;border=30363d">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://dev-readme-contributions.vercel.app/?user=alvar3zjos3&amp;layout=relieve&amp;theme=stats-github-dark&amp;stroke=30363d&amp;border=30363d">
+      <img src="https://dev-readme-contributions.vercel.app/?user=alvar3zjos3&amp;layout=relieve&amp;theme=white" alt="Contribuciones totales, actividad de los últimos 28 días, racha actual y mejor racha" width="754">
+    </picture>
   </a>
-</div>
+</p>
 
-<!-- Wakatime (Modo Negro) -->
-<div align="center">
-  <a href="https://github.com/alvar3zjos3#gh-dark-mode-only">
-    <img
-        src="https://dev-readme-stats.vercel.app/api/wakatime?username=alvar3zjos3&layout=compact&icon_color=2d77dc&title_color=2d77dc&text_color=ffffff&bg_color=0d1117&hide_border=true"
-        alt="Mi estadisticas de Wakatime"
-      />
+<p align="center">
+  <a href="https://wakatime.com/@alvar3zjos3">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://dev-readme-stats.vercel.app/api/wakatime?username=alvar3zjos3&amp;layout=compact&amp;card_width=495&amp;cache_seconds=43200&amp;border_radius=14&amp;theme=github_dark&amp;border_color=30363d">
+      <img src="https://dev-readme-stats.vercel.app/api/wakatime?username=alvar3zjos3&amp;layout=compact&amp;card_width=495&amp;cache_seconds=43200&amp;border_radius=14&amp;theme=white" alt="Tiempo de programación por lenguaje en WakaTime" width="754">
+    </picture>
   </a>
-</div>
-
-<br>
+</p>
 
 <div align="center">
   <picture>
