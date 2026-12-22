@@ -91,9 +91,9 @@
 </p>
 
 <p align="center">
-  <a href="https://dev-readme-contributions.vercel.app/generador?user=alvar3zjos3&amp;layout=relieve&amp;theme=stats-github-dark&amp;stroke=30363d&amp;border=30363d">
+  <a href="https://dev-readme-contributions.vercel.app/generador?user=alvar3zjos3&amp;layout=arquitectura&amp;theme=stats-github-dark&amp;stroke=30363d&amp;border=30363d">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://dev-readme-contributions.vercel.app/?user=alvar3zjos3&amp;layout=relieve&amp;theme=stats-github-dark&amp;stroke=30363d&amp;border=30363d">
+      <source media="(prefers-color-scheme: dark)" srcset="https://dev-readme-contributions.vercel.app/?user=alvar3zjos3&amp;layout=arquitectura&amp;theme=stats-github-dark&amp;stroke=30363d&amp;border=30363d">
       <img src="https://dev-readme-contributions.vercel.app/?user=alvar3zjos3&amp;layout=relieve&amp;theme=white" alt="Contribuciones totales, actividad de los últimos 28 días, racha actual y mejor racha" width="754">
     </picture>
   </a>
